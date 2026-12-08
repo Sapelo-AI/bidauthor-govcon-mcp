@@ -1,0 +1,149 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.bidauthor/bidauthor",
+  "title": "BidAuthor",
+  "description": "Search open government bids, bid tabulations, contract awards, contractors, and recompetes.",
+  "version": "1.0.0",
+  "websiteUrl": "https://bidauthor.com",
+  "repository": {
+    "url": "https://github.com/Sapelo-AI/bidauthor",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://bidauthor.com/icon.png",
+      "mimeType": "image/png"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.bidauthor.com/mcp/public"
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://api.bidauthor.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer API key or OAuth 2.0 access token for authenticated BidAuthor workspace tools.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "catalogIdentifier": "urn:air:bidauthor.com:mcp:bidauthor",
+      "anonymousPublicAccess": true,
+      "llmsTxt": "https://bidauthor.com/llms.txt",
+      "llmsFullTxt": "https://bidauthor.com/llms-full.txt",
+      "serverCard": "https://api.bidauthor.com/mcp/public/server-card",
+      "wellKnownMcp": "https://api.bidauthor.com/.well-known/mcp.json",
+      "aiCatalog": "https://api.bidauthor.com/.well-known/ai-catalog.json",
+      "agentCard": "https://api.bidauthor.com/.well-known/agent.json",
+      "openapiGpt": "https://api.bidauthor.com/api/public/openapi-gpt.json",
+      "markdownMirrorPrefix": "https://bidauthor.com/md/",
+      "syndicationFeeds": "https://bidauthor.com/feeds",
+      "publicTools": [
+        {
+          "name": "search_open_bids",
+          "title": "Search open government bids and RFPs",
+          "description": "Search active federal, state, city, county, school, and utility bids by keyword, state, buyer, NAICS, set-aside, platform, or deadline.",
+          "readOnly": true
+        },
+        {
+          "name": "get_bid",
+          "title": "Read one public bid in full",
+          "description": "Inspect one open bid notice with description, dates, NAICS/PSC codes, set-asides, documents count, and official notice link.",
+          "readOnly": true
+        },
+        {
+          "name": "get_state_bids",
+          "title": "What a state's governments are buying now",
+          "description": "Live state procurement snapshot with open bid counts, closing-soon counts, top active buyers, and newest bids.",
+          "readOnly": true
+        },
+        {
+          "name": "get_agency_profile",
+          "title": "What one government buyer has out for bid",
+          "description": "Open bids, posting portals, and soonest-due solicitations for a government agency, city, county, or school district.",
+          "readOnly": true
+        },
+        {
+          "name": "get_data_status",
+          "title": "How current BidAuthor's bid data is",
+          "description": "Source portal coverage, open bid counts per platform, newest postings, and refresh timestamps.",
+          "readOnly": true
+        },
+        {
+          "name": "search_bid_results",
+          "title": "Search historical government bid tabulations and results",
+          "description": "Search past bid tabulations by keyword, state, agency, competing bidder name, NAICS code, or minimum bidder count.",
+          "readOnly": true
+        },
+        {
+          "name": "get_bid_result",
+          "title": "Read one full bid tabulation with every bidder and price",
+          "description": "Read every bidder rank, price, percent above low bid, low-to-second spread, engineer estimate delta, and plan holders list.",
+          "readOnly": true
+        },
+        {
+          "name": "search_awards",
+          "title": "Search public government contract awards",
+          "description": "Search awarded government contracts by keyword, awardee, agency, state, NAICS, dollar value, or fiscal year.",
+          "readOnly": true
+        },
+        {
+          "name": "get_contractor_profile",
+          "title": "Read a government contractor's win history and bidding profile",
+          "description": "Contractor win history, total award value, tabulated win rate, top agencies, competitors, and expiring awards by name or UEI.",
+          "readOnly": true
+        },
+        {
+          "name": "search_recompetes",
+          "title": "Search expiring government contracts coming up for recompete",
+          "description": "Search expiring government contracts approaching recompete by state, agency, NAICS, incumbent, expiration horizon, or minimum value.",
+          "readOnly": true
+        },
+        {
+          "name": "get_market_benchmarks",
+          "title": "Get government bidding competition and pricing benchmarks",
+          "description": "Historical bidder density, median low-to-second spreads, engineer estimate variance, and median award sizes by state, agency, NAICS, or vertical.",
+          "readOnly": true
+        },
+        {
+          "name": "search_deadlines",
+          "title": "Search upcoming US government bid deadlines by state and window",
+          "description": "Find US government bids closing within 72h, 7d, 14d, or 30d nationally or by state with hours remaining.",
+          "readOnly": true
+        },
+        {
+          "name": "get_set_aside_market",
+          "title": "Get US set-aside contracting volume, agencies, and open bids",
+          "description": "Open bids, awards, recompetes, and eligibility rules across 8(a), SDVOSB, WOSB, HUBZone, Small Business, Veteran-Owned, Minority/DBE, and Full & Open.",
+          "readOnly": true
+        },
+        {
+          "name": "get_contract_vehicle",
+          "title": "Get federal contract vehicle and GWAC task-order intelligence",
+          "description": "Task-order volume, top incumbents, ordering agencies, and recompetes across GSA MAS, OASIS+, SEWP, CIO-SP3, Alliant, 8(a) STARS III, Polaris, SeaPort-NxG, T4NG, ITES-3S, EAGLE, and DoD IDIQ.",
+          "readOnly": true
+        },
+        {
+          "name": "get_psc_market",
+          "title": "Get Federal Product and Service Code (PSC) contracting intelligence",
+          "description": "Live open solicitations, awards, recompetes, NAICS crosswalks, and top agencies for 4-character Federal PSC codes.",
+          "readOnly": true
+        },
+        {
+          "name": "get_far_reference",
+          "title": "Get Federal Acquisition Regulation (FAR) and DFARS contracting rules and thresholds",
+          "description": "Primary-source 48 CFR FAR Parts 2 through 52 and DFARS 252.204-7012/7021 CMMC thresholds, proposal rules, and compliance checklists.",
+          "readOnly": true
+        }
+      ]
+    }
+  }
+}

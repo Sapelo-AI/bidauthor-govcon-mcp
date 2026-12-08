@@ -1,0 +1,71 @@
+# Smithery remote MCP server descriptor for BidAuthor Public Procurement Intelligence
+# Endpoint is live, anonymous, read-only Streamable HTTP (no API key or secrets required).
+
+name: bidauthor-public
+displayName: BidAuthor Public Government Contracting Intelligence
+version: 1.0.0
+description: >-
+  Free, anonymous, read-only MCP server with 16 live US and Canadian government
+  procurement intelligence tools: open RFPs/RFQs/IFBs, historical bid tabulations,
+  contract awards, contractor win histories, expiring recompetes, set-aside markets,
+  federal GWAC/IDIQ vehicles, Federal PSC codes, and 48 CFR FAR/DFARS rules.
+homepage: https://bidauthor.com/agents
+documentationUrl: https://bidauthor.com/llms.txt
+license: CC-BY-4.0
+runtime: remote
+
+startCommand:
+  type: http
+  url: https://api.bidauthor.com/mcp/public
+  configSchema:
+    type: object
+    properties: {}
+    additionalProperties: false
+
+discovery:
+  serverJson: https://api.bidauthor.com/.well-known/mcp/server.json
+  wellKnownMcp: https://api.bidauthor.com/.well-known/mcp.json
+  serverCard: https://api.bidauthor.com/mcp/public/server-card
+  agentCard: https://api.bidauthor.com/.well-known/agent.json
+  openapiGpt: https://api.bidauthor.com/api/public/openapi-gpt.json
+  llmsTxt: https://bidauthor.com/llms.txt
+  llmsFullTxt: https://bidauthor.com/llms-full.txt
+
+categories:
+  - government-data
+  - procurement
+  - business-intelligence
+  - legal-compliance
+  - search
+
+tags:
+  - govcon
+  - rfp
+  - sam-gov
+  - federal-contracting
+  - sled
+  - bid-tabulations
+  - recompetes
+  - far-dfars
+  - cmmc
+  - gsa-mas
+  - naics
+  - psc
+
+tools:
+  - search_open_bids
+  - get_bid
+  - get_state_bids
+  - get_agency_profile
+  - get_data_status
+  - search_bid_results
+  - get_bid_result
+  - search_awards
+  - get_contractor_profile
+  - search_recompetes
+  - get_market_benchmarks
+  - search_deadlines
+  - get_set_aside_market
+  - get_contract_vehicle
+  - get_psc_market
+  - get_far_reference

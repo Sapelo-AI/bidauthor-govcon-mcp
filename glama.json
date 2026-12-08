@@ -1,0 +1,74 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "maintainers": [
+    "Sapelo-AI"
+  ],
+  "name": "com.bidauthor/bidauthor",
+  "displayName": "BidAuthor Public Government Contracting Intelligence",
+  "description": "Anonymous, read-only Streamable HTTP MCP server providing 16 live tools for US and Canadian open government bids (federal and SLED), historical bid tabulations, contract awards, contractor win histories, expiring recompetes, set-asides, federal GWACs/vehicles, Federal PSC codes, and 48 CFR FAR/DFARS rules.",
+  "version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "homepage": "https://bidauthor.com/agents",
+  "repository": "https://github.com/Sapelo-AI/bidauthor",
+  "transport": {
+    "type": "streamable-http",
+    "url": "https://api.bidauthor.com/mcp/public",
+    "authentication": "none"
+  },
+  "authenticatedTransport": {
+    "type": "streamable-http",
+    "url": "https://api.bidauthor.com/mcp",
+    "authentication": "oauth2_or_bearer",
+    "oauthMetadata": "https://api.bidauthor.com/.well-known/oauth-authorization-server"
+  },
+  "discovery": {
+    "officialServerJson": "https://api.bidauthor.com/.well-known/mcp/server.json",
+    "wellKnownMcp": "https://api.bidauthor.com/.well-known/mcp.json",
+    "serverCard": "https://api.bidauthor.com/mcp/public/server-card",
+    "aiCatalog": "https://api.bidauthor.com/.well-known/ai-catalog.json",
+    "agentCard": "https://api.bidauthor.com/.well-known/agent.json",
+    "openapiGpt": "https://api.bidauthor.com/api/public/openapi-gpt.json",
+    "llmsTxt": "https://bidauthor.com/llms.txt",
+    "llmsFullTxt": "https://bidauthor.com/llms-full.txt",
+    "researchData": "https://bidauthor.com/research-data"
+  },
+  "categories": [
+    "Government & Public Data",
+    "Business Intelligence",
+    "Search & Discovery",
+    "Compliance & Legal"
+  ],
+  "tags": [
+    "govcon",
+    "government-contracting",
+    "rfp",
+    "sam-gov",
+    "sled",
+    "bid-tabulations",
+    "contract-awards",
+    "recompetes",
+    "far-dfars",
+    "cmmc",
+    "gsa-mas",
+    "naics",
+    "psc"
+  ],
+  "tools": [
+    "search_open_bids",
+    "get_bid",
+    "get_state_bids",
+    "get_agency_profile",
+    "get_data_status",
+    "search_bid_results",
+    "get_bid_result",
+    "search_awards",
+    "get_contractor_profile",
+    "search_recompetes",
+    "get_market_benchmarks",
+    "search_deadlines",
+    "get_set_aside_market",
+    "get_contract_vehicle",
+    "get_psc_market",
+    "get_far_reference"
+  ]
+}
