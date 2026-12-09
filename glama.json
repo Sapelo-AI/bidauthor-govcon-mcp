@@ -1,7 +1,8 @@
 {
   "$schema": "https://glama.ai/mcp/schemas/server.json",
   "maintainers": [
-    "Sapelo-AI"
+    "Sapelo-AI",
+    "agertz7"
   ],
   "name": "com.bidauthor/bidauthor",
   "displayName": "BidAuthor Public Government Contracting Intelligence",
@@ -9,7 +10,7 @@
   "version": "1.0.0",
   "license": "CC-BY-4.0",
   "homepage": "https://bidauthor.com/agents",
-  "repository": "https://github.com/Sapelo-AI/bidauthor",
+  "repository": "https://github.com/Sapelo-AI/bidauthor-govcon-mcp",
   "transport": {
     "type": "streamable-http",
     "url": "https://api.bidauthor.com/mcp/public",
@@ -25,6 +26,7 @@
     "officialServerJson": "https://api.bidauthor.com/.well-known/mcp/server.json",
     "wellKnownMcp": "https://api.bidauthor.com/.well-known/mcp.json",
     "serverCard": "https://api.bidauthor.com/mcp/public/server-card",
+    "health": "https://api.bidauthor.com/mcp/public/health",
     "aiCatalog": "https://api.bidauthor.com/.well-known/ai-catalog.json",
     "agentCard": "https://api.bidauthor.com/.well-known/agent.json",
     "openapiGpt": "https://api.bidauthor.com/api/public/openapi-gpt.json",

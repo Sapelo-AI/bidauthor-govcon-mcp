@@ -19,6 +19,7 @@ Query open federal, state, city, county, school, and utility bids, historical bi
 | Official MCP Registry `server.json` | `https://api.bidauthor.com/.well-known/mcp/server.json` (`https://bidauthor.com/.well-known/mcp/server.json`) |
 | Standard `.well-known/mcp.json` | `https://api.bidauthor.com/.well-known/mcp.json` (`https://bidauthor.com/.well-known/mcp.json`) |
 | MCP Server Card (SEP-2127) | `https://api.bidauthor.com/mcp/public/server-card` |
+| Public MCP Health Check | `https://api.bidauthor.com/mcp/public/health` |
 | AI Catalog (`ai-catalog.json`) | `https://api.bidauthor.com/.well-known/ai-catalog.json` (`https://bidauthor.com/.well-known/ai-catalog.json`) |
 | Google A2A Agent Card (`agent.json`) | `https://api.bidauthor.com/.well-known/agent.json` (`https://bidauthor.com/.well-known/agent.json`) |
 | OpenAI Custom GPT / Connector OpenAPI | `https://api.bidauthor.com/api/public/openapi-gpt.json` |

@@ -6,8 +6,9 @@
   "version": "1.0.0",
   "websiteUrl": "https://bidauthor.com",
   "repository": {
-    "url": "https://github.com/Sapelo-AI/bidauthor",
-    "source": "github"
+    "url": "https://github.com/Sapelo-AI/bidauthor-govcon-mcp",
+    "source": "github",
+    "id": "1487854542"
   },
   "icons": [
     {
@@ -40,6 +41,7 @@
       "llmsTxt": "https://bidauthor.com/llms.txt",
       "llmsFullTxt": "https://bidauthor.com/llms-full.txt",
       "serverCard": "https://api.bidauthor.com/mcp/public/server-card",
+      "healthEndpoint": "https://api.bidauthor.com/mcp/public/health",
       "wellKnownMcp": "https://api.bidauthor.com/.well-known/mcp.json",
       "aiCatalog": "https://api.bidauthor.com/.well-known/ai-catalog.json",
       "agentCard": "https://api.bidauthor.com/.well-known/agent.json",

@@ -10,6 +10,7 @@ description: >-
   contract awards, contractor win histories, expiring recompetes, set-aside markets,
   federal GWAC/IDIQ vehicles, Federal PSC codes, and 48 CFR FAR/DFARS rules.
 homepage: https://bidauthor.com/agents
+repository: https://github.com/Sapelo-AI/bidauthor-govcon-mcp
 documentationUrl: https://bidauthor.com/llms.txt
 license: CC-BY-4.0
 runtime: remote
@@ -26,6 +27,7 @@ discovery:
   serverJson: https://api.bidauthor.com/.well-known/mcp/server.json
   wellKnownMcp: https://api.bidauthor.com/.well-known/mcp.json
   serverCard: https://api.bidauthor.com/mcp/public/server-card
+  health: https://api.bidauthor.com/mcp/public/health
   agentCard: https://api.bidauthor.com/.well-known/agent.json
   openapiGpt: https://api.bidauthor.com/api/public/openapi-gpt.json
   llmsTxt: https://bidauthor.com/llms.txt
