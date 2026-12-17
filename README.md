@@ -1,4 +1,6 @@
 # BidAuthor Public Government Contracting MCP Server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-sapelo-ai-bidauthor-govcon-mcp-d91fc7fd/badge.svg)](https://www.tensorblock.co/mcp/servers/github-sapelo-ai-bidauthor-govcon-mcp-d91fc7fd)
+
 
 **Live, zero-auth Streamable HTTP Model Context Protocol (MCP) server for US and Canadian government procurement intelligence.**
 
